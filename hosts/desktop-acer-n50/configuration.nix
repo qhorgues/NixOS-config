@@ -27,14 +27,14 @@ in
         cpu.vendor = "intel"; # "intel"/"amd"
         ssd.lists = [ "/" ]; # All mountpoint with a SSD
         gpu = {
-          vendor = "nvidia"; #  "amd"/"nvidia"/"intel"
-          generation = "pascal"; # Use chipset reférence or null
-          # (ex: Nvidia: "ada-lovelace", "blackwell",
-          #               "ampere", "pascal",
-          #  AMD: "rdna4", "gcn-4-gen", "gcn-1-gen")
-          compute.backend = "cuda"; #  "rocm"/"cuda"/"intel"/"cpu"
+          dedicated = {
+            vendor = "nvidia";
+            generation = "pascal";
+            pciId = "10de:1c82";
+            pciAddr = "01:00.0";
+            drmIndex = 1;
+          };
         };
-        bluetooth.enable = true;
       };
       desktop = "gnome"; # "cli"/"gnome"/"plasma"/"lxqt"
       fonts.enable = true;
