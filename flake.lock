@@ -2,7 +2,9 @@
   "nodes": {
     "agenix": {
       "inputs": {
-        "nixpkgs": ["nixpkgs"]
+        "nixpkgs": [
+          "nixpkgs"
+        ]
       },
       "locked": {
         "lastModified": 1795823210,
@@ -22,7 +24,9 @@
       "inputs": {
         "crane": "crane",
         "flake-utils": "flake-utils",
-        "nixpkgs": ["nixpkgs"]
+        "nixpkgs": [
+          "nixpkgs"
+        ]
       },
       "locked": {
         "lastModified": 1795435598,
@@ -55,7 +59,12 @@
     },
     "fenix": {
       "inputs": {
-        "nixpkgs": ["mxpkgs", "modulix-core-utils", "naersk", "nixpkgs"],
+        "nixpkgs": [
+          "mxpkgs",
+          "modulix-core-utils",
+          "naersk",
+          "nixpkgs"
+        ],
         "rust-analyzer-src": "rust-analyzer-src"
       },
       "locked": {
@@ -99,7 +108,10 @@
     },
     "firefox-addons": {
       "inputs": {
-        "nixpkgs": ["mxpkgs", "nixpkgs"]
+        "nixpkgs": [
+          "mxpkgs",
+          "nixpkgs"
+        ]
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
@@ -227,7 +239,10 @@
     },
     "home-manager": {
       "inputs": {
-        "nixpkgs": ["mxpkgs", "nixpkgs"]
+        "nixpkgs": [
+          "mxpkgs",
+          "nixpkgs"
+        ]
       },
       "locked": {
         "lastModified": 1797704460,
@@ -247,7 +262,10 @@
     "modulix-core-utils": {
       "inputs": {
         "naersk": "naersk",
-        "nixpkgs": ["mxpkgs", "nixpkgs"]
+        "nixpkgs": [
+          "mxpkgs",
+          "nixpkgs"
+        ]
       },
       "locked": {
         "lastModified": 1793447366,
@@ -267,7 +285,11 @@
     "modulix-core-utils_2": {
       "inputs": {
         "naersk": "naersk_2",
-        "nixpkgs": ["mxpkgs", "modulix-daemon", "nixpkgs"]
+        "nixpkgs": [
+          "mxpkgs",
+          "modulix-daemon",
+          "nixpkgs"
+        ]
       },
       "locked": {
         "lastModified": 1793447366,
@@ -314,7 +336,9 @@
         "modulix-daemon": "modulix-daemon",
         "nix-cachyos-kernel": "nix-cachyos-kernel",
         "nixpkgs": "nixpkgs_6",
-        "nixpkgs-unstable": ["nixpkgs-unstable"]
+        "nixpkgs-unstable": [
+          "nixpkgs-unstable"
+        ]
       },
       "locked": {
         "lastModified": 1797841343,
@@ -395,11 +419,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1797933450,
-        "narHash": "sha256-xjuiIqhOLyxfK163UxnnctDbedzKKRkDQzD9FY74Fig=",
+        "lastModified": 1797885235,
+        "narHash": "sha256-cTXYf3vrET1tdazd6alHm7/BD+uv3P1EQyZPnpH+RC4=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "aad6797258890a23f1199530403b552d09c75ac6",
+        "rev": "a0cca0b566343d6e5c76ad8c1a1b1e768b72b5cb",
         "type": "github"
       },
       "original": {
@@ -537,11 +561,11 @@
     },
     "nixpkgs_7": {
       "locked": {
-        "lastModified": 1797333387,
-        "narHash": "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI=",
-        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+        "lastModified": 1796541329,
+        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -554,7 +578,10 @@
         "coe33": "coe33",
         "mxpkgs": "mxpkgs",
         "nixos-hardware": "nixos-hardware",
-        "nixpkgs": ["mxpkgs", "nixpkgs"],
+        "nixpkgs": [
+          "mxpkgs",
+          "nixpkgs"
+        ],
         "nixpkgs-unstable": "nixpkgs-unstable"
       }
     },
