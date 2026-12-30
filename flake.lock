@@ -2,9 +2,7 @@
   "nodes": {
     "agenix": {
       "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
+        "nixpkgs": ["nixpkgs"]
       },
       "locked": {
         "lastModified": 1795823210,
@@ -24,9 +22,7 @@
       "inputs": {
         "crane": "crane",
         "flake-utils": "flake-utils",
-        "nixpkgs": [
-          "nixpkgs"
-        ]
+        "nixpkgs": ["nixpkgs"]
       },
       "locked": {
         "lastModified": 1795435598,
@@ -59,12 +55,7 @@
     },
     "fenix": {
       "inputs": {
-        "nixpkgs": [
-          "mxpkgs",
-          "modulix-core-utils",
-          "naersk",
-          "nixpkgs"
-        ],
+        "nixpkgs": ["mxpkgs", "modulix-core-utils", "naersk", "nixpkgs"],
         "rust-analyzer-src": "rust-analyzer-src"
       },
       "locked": {
@@ -108,10 +99,7 @@
     },
     "firefox-addons": {
       "inputs": {
-        "nixpkgs": [
-          "mxpkgs",
-          "nixpkgs"
-        ]
+        "nixpkgs": ["mxpkgs", "nixpkgs"]
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
@@ -239,10 +227,7 @@
     },
     "home-manager": {
       "inputs": {
-        "nixpkgs": [
-          "mxpkgs",
-          "nixpkgs"
-        ]
+        "nixpkgs": ["mxpkgs", "nixpkgs"]
       },
       "locked": {
         "lastModified": 1798557078,
@@ -262,10 +247,7 @@
     "modulix-core-utils": {
       "inputs": {
         "naersk": "naersk",
-        "nixpkgs": [
-          "mxpkgs",
-          "nixpkgs"
-        ]
+        "nixpkgs": ["mxpkgs", "nixpkgs"]
       },
       "locked": {
         "lastModified": 1793447366,
@@ -285,11 +267,7 @@
     "modulix-core-utils_2": {
       "inputs": {
         "naersk": "naersk_2",
-        "nixpkgs": [
-          "mxpkgs",
-          "modulix-daemon",
-          "nixpkgs"
-        ]
+        "nixpkgs": ["mxpkgs", "modulix-daemon", "nixpkgs"]
       },
       "locked": {
         "lastModified": 1793447366,
@@ -336,9 +314,7 @@
         "modulix-daemon": "modulix-daemon",
         "nix-cachyos-kernel": "nix-cachyos-kernel",
         "nixpkgs": "nixpkgs_6",
-        "nixpkgs-unstable": [
-          "nixpkgs-unstable"
-        ]
+        "nixpkgs-unstable": ["nixpkgs-unstable"]
       },
       "locked": {
         "lastModified": 1798621102,
@@ -578,10 +554,7 @@
         "coe33": "coe33",
         "mxpkgs": "mxpkgs",
         "nixos-hardware": "nixos-hardware",
-        "nixpkgs": [
-          "mxpkgs",
-          "nixpkgs"
-        ],
+        "nixpkgs": ["mxpkgs", "nixpkgs"],
         "nixpkgs-unstable": "nixpkgs-unstable"
       }
     },
